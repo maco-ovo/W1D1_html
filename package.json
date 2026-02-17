@@ -1,0 +1,25 @@
+{
+  "name": "w1d1-html",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "live-server .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maco-ovo/W1D1_html.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/maco-ovo/W1D1_html/issues"
+  },
+  "homepage": "https://github.com/maco-ovo/W1D1_html#readme",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
